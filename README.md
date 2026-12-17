@@ -5,9 +5,9 @@ A static website about the history of the Ford GT40, ready to publish with GitHu
 ## Site files
 
 - `index.html` — homepage
-- `css/gt40.css` — responsive styling
-- `assets/img/gt40-mk2.svg` — original GT40-inspired illustration (not a historical photograph)
-- `gt40.html` — gallery page
+- `css/gt40.css` — site stylesheet
+- `assets/img/gt40_mk2.jpg` and `assets/img/1966leman.jpg` — supplied GT40 photographs
+- `gt40.html` — photo page
 
 ## Publish with GitHub Pages
 
